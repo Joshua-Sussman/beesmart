@@ -2,7 +2,7 @@ import Button from "../../../Components/SmallComponents/Button";
 import tick from "../../../assets/check-mark-forcongratulationsection.png";
 import { Link } from "react-router-dom";
 
-const CongratulationsSection = () => {
+const BusinessCongratulationsSection = () => {
   const userEmail = localStorage.getItem("registered_email");
 
   return (
@@ -15,7 +15,7 @@ const CongratulationsSection = () => {
       </div> */}
             <img src={tick} className="w-16 sm:w-24 md:w-40 lg:w-40 xl:w-48" alt="Tick" />
             <h2 className="mt-8 mb-6">We’ve sent a confirmation code to your email:</h2> 
-            {userEmail} 
+            {userEmail}
             <div className="mt-8 mb-6">
               <ul className="steps">
                 <li className="step step-secondary"></li>
@@ -33,4 +33,4 @@ const CongratulationsSection = () => {
   );
 };
 
-export default CongratulationsSection;
+export default BusinessCongratulationsSection;
