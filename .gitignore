@@ -13,3 +13,6 @@ migrations
 envs/*.env
 
 envs/*.env
+backend/user/keys/*.pem
+backend/user/keys/*.key
+!backend/user/keys/AppleWWDRCA.pem

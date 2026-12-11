@@ -1,3 +1,4 @@
+import os
 from django.http import FileResponse
 from wallet.models import Pass, Barcode, Generic
 
@@ -36,7 +37,7 @@ def build_pass(nickname, serial_nr, to_qr, secret_key):
     passfile.addFile('thumbnail@3x.png', open('user/keys/img/thumbnail@3x.png', 'rb'))  # Super retina display
 
     # Create and output the Passbook file (.pkpass)
-    password = 'Admin@123'
+    password = os.environ.get('PASS_KEY_PASSWORD', '')  # set in the environment; the signing key is not in this repository
     file_name = f'passes/{nickname}.pkpass'
     passfile.create('user/keys/certificate.pem', 'user/keys/mykey.key', 'user/keys/AppleWWDRCA.pem', password,
                     file_name)
