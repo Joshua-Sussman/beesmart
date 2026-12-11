@@ -1,5 +1,10 @@
 # BeeSmart
 
+<img src="docs/beesmart-logo.png" width="360" alt="BeeSmart">
+
+<img src="docs/beesmart-screens.jpg" width="760" alt="BeeSmart web app and phone screens">
+
+
 ## **INTRODUCTION**
 
 - Final project for Batch27 of the Constructor Academy's Full-Stack Web Development Bootcamp;
