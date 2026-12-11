@@ -9,3 +9,7 @@ media-files
 node_modules
 migrations
 /backend/campaign/migrations/
+
+envs/*.env
+
+envs/*.env
