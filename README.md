@@ -10,7 +10,7 @@
 - Final project for Batch27 of the Constructor Academy's Full-Stack Web Development Bootcamp;
 - BeeSmart team:
   - Erzsebet Erdei (Böbi): 
-  - Joshua Sussman: 
+  - Joshua Sussman: https://github.com/Joshua-Sussman (logo and brand, home page and navigation, presentation lead)
   - Raphael Cordon: https://github.com/raphaelcordon
   - Vytas Urbelis: https://github.com/vytautas-urbelis
 
